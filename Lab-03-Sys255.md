@@ -21,3 +21,5 @@ ls -l
 ssh ethan@dhcp01-ethan
 
 ping -c1 (IP)
+
+man hier
